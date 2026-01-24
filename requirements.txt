@@ -1,0 +1,9 @@
+playwright
+browser-use
+langchain-openai
+pydantic-settings
+pytest
+pytest-asyncio
+python-dotenv
+Pillow
+openai
