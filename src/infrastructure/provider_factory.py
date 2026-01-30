@@ -13,6 +13,8 @@ from src.core.interfaces import LLMProvider
 from src.config.settings import settings, LLMProviderType
 from src.infrastructure.llm_provider import ZenMuxLLMProvider
 from src.infrastructure.lmstudio_provider import LMStudioLLMProvider
+from src.infrastructure.puter_provider import PuterLLMProvider
+from src.infrastructure.gemini_provider import GeminiLLMProvider
 
 
 # Provider registry - maps provider type to implementation class
@@ -20,6 +22,8 @@ from src.infrastructure.lmstudio_provider import LMStudioLLMProvider
 _PROVIDER_REGISTRY: Dict[LLMProviderType, Type[LLMProvider]] = {
     "zenmux": ZenMuxLLMProvider,
     "lmstudio": LMStudioLLMProvider,
+    "puter": PuterLLMProvider,
+    "gemini": GeminiLLMProvider,
 }
 
 

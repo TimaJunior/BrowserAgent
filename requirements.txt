@@ -7,3 +7,4 @@ pytest-asyncio
 python-dotenv
 Pillow
 openai
+langchain-google-genai

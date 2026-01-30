@@ -11,9 +11,9 @@ class ZenMuxLLMProvider(LLMProvider):
             base_url=settings.zenmux_api_url,
             api_key=settings.zenmux_api_key,
             model=settings.zenmux_model,
-            temperature=0,
-            max_retries=10, # Increased robustness for Rate Limits
-            add_schema_to_system_prompt=True,
+            temperature=0.1, 
+            max_retries=10,
+            timeout=120, # Increased for Vision processing
         )
 
     def get_llm_model(self):
